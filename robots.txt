@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://toufickmondal25.github.io/sitemap.xml
